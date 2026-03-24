@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stats | IPL 2026 Live</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Horizontal Ticker -->
+  <div class="live-ticker"><div class="ticker-content" id="ticker-content"></div></div>
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand"><span class="brand-accent">IPL</span> Live 2026</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Live Scores</a>
+        <a href="schedule.html" class="nav-link">Schedule</a>
+        <a href="points.html" class="nav-link">Points Table</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="stats.html" class="nav-link active">Stats</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>Tournament Stats</h1>
+      <p>Top performers of IPL 2026</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+      <div class="table-container">
+        <h3 style="padding: 1rem 1.2rem; background: rgba(255,171,0,0.1); color: #ffab00; border-bottom: 1px solid var(--border-color);">Orange Cap (Most Runs)</h3>
+        <table>
+          <thead>
+            <tr><th>Pos</th><th>Player</th><th>Runs</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td><strong>V Kohli</strong> (RCB)</td><td>365</td></tr>
+            <tr><td>2</td><td><strong>S Gill</strong> (GT)</td><td>310</td></tr>
+            <tr><td>3</td><td><strong>R Gaikwad</strong> (CSK)</td><td>295</td></tr>
+            <tr><td>4</td><td><strong>Y Jaiswal</strong> (RR)</td><td>280</td></tr>
+            <tr><td>5</td><td><strong>H Klaasen</strong> (SRH)</td><td>265</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-container">
+        <h3 style="padding: 1rem 1.2rem; background: rgba(146,0,255,0.1); color: #b455ff; border-bottom: 1px solid var(--border-color);">Purple Cap (Most Wickets)</h3>
+        <table>
+          <thead>
+            <tr><th>Pos</th><th>Player</th><th>Wickets</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td><strong>J Bumrah</strong> (MI)</td><td>12</td></tr>
+            <tr><td>2</td><td><strong>M Pathirana</strong> (CSK)</td><td>10</td></tr>
+            <tr><td>3</td><td><strong>Y Chahal</strong> (RR)</td><td>9</td></tr>
+            <tr><td>4</td><td><strong>T Boult</strong> (RR)</td><td>8</td></tr>
+            <tr><td>5</td><td><strong>Rashid K</strong> (GT)</td><td>8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-accent">IPL</span> Live 2026
+        <p>Your one-stop destination for all things cricket. Live scores, news, and stats.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Points Table | IPL 2026 Live</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Horizontal Ticker -->
+  <div class="live-ticker"><div class="ticker-content" id="ticker-content"></div></div>
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand"><span class="brand-accent">IPL</span> Live 2026</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Live Scores</a>
+        <a href="schedule.html" class="nav-link">Schedule</a>
+        <a href="points.html" class="nav-link active">Points Table</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="stats.html" class="nav-link">Stats</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>IPL 2026 Standings</h1>
+      <p>Current team rankings and NRR</p>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Pos</th>
+            <th>Team</th>
+            <th>Pld</th>
+            <th>Won</th>
+            <th>Lost</th>
+            <th>Pts</th>
+            <th>NRR</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="top-4"><td>1</td><td><strong>CSK</strong></td><td>5</td><td>4</td><td>1</td><td><strong>8</strong></td><td>+1.205</td></tr>
+          <tr class="top-4"><td>2</td><td><strong>RR</strong></td><td>5</td><td>4</td><td>1</td><td><strong>8</strong></td><td>+0.985</td></tr>
+          <tr class="top-4"><td>3</td><td><strong>KKR</strong></td><td>5</td><td>3</td><td>2</td><td><strong>6</strong></td><td>+0.540</td></tr>
+          <tr class="top-4"><td>4</td><td><strong>SRH</strong></td><td>5</td><td>3</td><td>2</td><td><strong>6</strong></td><td>+0.320</td></tr>
+          <tr><td>5</td><td><strong>MI</strong></td><td>5</td><td>2</td><td>3</td><td><strong>4</strong></td><td>-0.120</td></tr>
+          <tr><td>6</td><td><strong>GT</strong></td><td>5</td><td>2</td><td>3</td><td><strong>4</strong></td><td>-0.450</td></tr>
+          <tr><td>7</td><td><strong>LSG</strong></td><td>5</td><td>2</td><td>3</td><td><strong>4</strong></td><td>-0.650</td></tr>
+          <tr><td>8</td><td><strong>RCB</strong></td><td>5</td><td>1</td><td>4</td><td><strong>2</strong></td><td>-0.890</td></tr>
+          <tr><td>9</td><td><strong>PBKS</strong></td><td>5</td><td>1</td><td>4</td><td><strong>2</strong></td><td>-1.100</td></tr>
+          <tr><td>10</td><td><strong>DC</strong></td><td>5</td><td>0</td><td>5</td><td><strong>0</strong></td><td>-1.450</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-accent">IPL</span> Live 2026
+        <p>Your one-stop destination for all things cricket. Live scores, news, and stats.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

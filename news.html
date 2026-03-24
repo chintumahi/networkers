@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News | IPL 2026 Live</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Horizontal Ticker -->
+  <div class="live-ticker"><div class="ticker-content" id="ticker-content"></div></div>
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand"><span class="brand-accent">IPL</span> Live 2026</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Live Scores</a>
+        <a href="schedule.html" class="nav-link">Schedule</a>
+        <a href="points.html" class="nav-link">Points Table</a>
+        <a href="news.html" class="nav-link active">News</a>
+        <a href="stats.html" class="nav-link">Stats</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div class="page-header">
+      <h1>Latest Cricket News</h1>
+      <p>Exclusive coverage and analysis</p>
+    </div>
+
+    <section class="featured-news">
+      <div class="news-grid">
+          <article class="news-card">
+              <div class="news-img" style="background-image: url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=800&auto=format&fit=crop');"></div>
+              <div class="news-content">
+                  <span class="news-tag">Breaking</span>
+                  <h3>IPL 2026 Auction: Top 10 most expensive buys</h3>
+                  <p>Discover which players broke the bank in this year's highly anticipated mega auction.</p>
+              </div>
+          </article>
+          <article class="news-card">
+              <div class="news-img" style="background-image: url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=800&auto=format&fit=crop');"></div>
+              <div class="news-content">
+                  <span class="news-tag">Analysis</span>
+                  <h3>Team Preview: Defending Champions Look Strong</h3>
+                  <p>A deep dive into the squad depth and potential playing XI for the upcoming season.</p>
+              </div>
+          </article>
+          <article class="news-card">
+              <div class="news-img" style="background-image: url('https://images.unsplash.com/photo-1624526267942-ab0f0bfeeb9c?q=80&w=800&auto=format&fit=crop');"></div>
+              <div class="news-content">
+                  <span class="news-tag">Interview</span>
+                  <h3>"We are aiming for the cup", says new Captain</h3>
+                  <p>Exclusive interview revealing the mindset and strategies ahead of the opening fixture.</p>
+              </div>
+          </article>
+          <article class="news-card">
+              <div class="news-img" style="background-image: url('https://images.unsplash.com/photo-1587280501635-6cb10ee15fd2?q=80&w=800&auto=format&fit=crop');"></div>
+              <div class="news-content">
+                  <span class="news-tag">Injury Update</span>
+                  <h3>Star Pacer doubtful for first half of the tournament</h3>
+                  <p>Medical team releases official statement regarding the ankle injury sustained in nets.</p>
+              </div>
+          </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-accent">IPL</span> Live 2026
+        <p>Your one-stop destination for all things cricket. Live scores, news, and stats.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
